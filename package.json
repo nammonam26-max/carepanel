@@ -1,0 +1,13 @@
+{
+  "name": "carepanel-patient-workspace",
+  "version": "1.1.0",
+  "private": true,
+  "description": "MERN patient workspace with medication safety module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "npm ci --prefix server --omit=dev && npm ci --prefix client --include=dev && npm run build --prefix client",
+    "start": "node server/src/server.js",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client"
+  }
+}
